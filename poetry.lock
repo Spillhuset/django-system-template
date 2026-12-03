@@ -583,5 +583,5 @@ test = ["pytest", "ruff"]
 
 [metadata]
 lock-version = "2.0"
-python-versions = "3.14.8"
-content-hash = "f66e938ca5bfda1f3bb1f4dc0a3683ca3fe97ff646f744d7c268ef5fb12af192"
+python-versions = "3.15.2"
+content-hash = "ef180bcf61f89ee2c20f66881415c75463f216f1fb24a623f01d69e6169ca0b7"
