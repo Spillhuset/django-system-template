@@ -291,13 +291,13 @@ tinycss2 = ">=1.2.1"
 
 [[package]]
 name = "django-guardian"
-version = "3.2.0"
+version = "3.5.3"
 description = "Per object permissions for Django"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 files = [
-    {file = "django_guardian-3.2.0-py3-none-any.whl", hash = "sha256:0768565a057988a93fc4a1d93649c4a794abfd7473a8408a079cfbf83c559d77"},
-    {file = "django_guardian-3.2.0.tar.gz", hash = "sha256:9e18ecd2e211b665972690c2d03d27bce0ea4932b5efac24a4bb9d526950a69e"},
+    {file = "django_guardian-3.5.3-py3-none-any.whl", hash = "sha256:c79911fd791842c4d0d11766c69007a6d29fa23cf58a58b01a1b44f9af9a5a02"},
+    {file = "django_guardian-3.5.3.tar.gz", hash = "sha256:049cbc325643b4d3c7a9f35400d3a811f315730b61e2e8c55bbcc1abeb1ed13c"},
 ]
 
 [package.dependencies]
@@ -584,4 +584,4 @@ test = ["pytest", "ruff"]
 [metadata]
 lock-version = "2.0"
 python-versions = "3.14.8"
-content-hash = "f66e938ca5bfda1f3bb1f4dc0a3683ca3fe97ff646f744d7c268ef5fb12af192"
+content-hash = "5a9851be3b31973f128623f67ea7939d66cee28a96d0ed8c313fa5e1895c1352"
